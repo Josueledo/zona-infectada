@@ -74,8 +74,8 @@ button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 <section class="ov" id="home"><div class="top"><button class="ic snd" aria-label="Som"><svg viewBox="0 0 22 22"><path d="M2 8h4l5-5v16l-5-5H2z"/><path class="on" d="M13 7h2v8h-2zM17 4h2v14h-2z"/></svg></button><span class="coin money"><svg><use href="#coin"/></svg><span class="bal">0</span></span></div><h1>Zona Infectada</h1>
  <div class="box col"><button class="go" id="bF">Fases<small id="sF"></small></button><button class="go blue" id="bI">Infinito<small id="sI"></small></button><div class="two"><button class="go gold" id="bL">Loja</button><button class="go alt" id="bH">Como jogar</button></div></div></section>
 <section class="ov pg" id="stages" hidden><header><button class="ic back" aria-label="Voltar ao menu"><svg viewBox="0 0 22 22"><path d="M12 3v5h8v6h-8v5L3 11z"/></svg></button><h2>Fases</h2><span class="coin money"><svg><use href="#coin"/></svg><span class="bal">0</span></span></header><main id="lvs"></main></section>
-<section class="ov pg" id="shop" hidden><header><button class="ic back" aria-label="Voltar ao menu"><svg viewBox="0 0 22 22"><path d="M12 3v5h8v6h-8v5L3 11z"/></svg></button><h2>Loja</h2><span class="coin money"><svg><use href="#coin"/></svg><span class="bal">0</span></span></header><main><h3>Equipamento</h3><div class="shop" id="sg"></div><h3>Armas para começar a partida</h3><div class="shop" id="sw"></div></main></section>
-<section class="ov pg" id="help" hidden><header><button class="ic back" aria-label="Voltar ao menu"><svg viewBox="0 0 22 22"><path d="M12 3v5h8v6h-8v5L3 11z"/></svg></button><h2>Como jogar</h2></header><main class="help"><p><b>Polegar esquerdo</b>Anda pelo mapa.</p><p><b>Sem mirar</b>O tiro é automático em quem entrar no círculo.</p><p><b>Polegar direito</b>Mira e atira só para onde você apontar.</p><p><b>Caixas</b>Encoste ou atire para quebrar. Elas têm armas, munição e kits de vida.</p><p><b>Moedas</b>Zumbis derrubam moedas. Passe perto para pegar e gaste na loja. Você fica com elas mesmo se perder.</p><p><b>Estrelas</b>Termine a fase com mais de 70% da vida para ganhar três.</p><p><b>No computador</b>WASD para andar, segure o mouse para mirar, números para trocar de arma.</p></main></section>
+<section class="ov pg" id="shop" hidden><header><button class="ic back" aria-label="Voltar ao menu"><svg viewBox="0 0 22 22"><path d="M12 3v5h8v6h-8v5L3 11z"/></svg></button><h2>Loja</h2><span class="coin money"><svg><use href="#coin"/></svg><span class="bal">0</span></span></header><main><h3>Equipamento</h3><div class="shop" id="sg"></div><h3>Suas armas (nas Fases, só estas)</h3><div class="shop" id="sw"></div></main></section>
+<section class="ov pg" id="help" hidden><header><button class="ic back" aria-label="Voltar ao menu"><svg viewBox="0 0 22 22"><path d="M12 3v5h8v6h-8v5L3 11z"/></svg></button><h2>Como jogar</h2></header><main class="help"><p><b>Polegar esquerdo</b>Anda pelo mapa.</p><p><b>Sem mirar</b>O tiro é automático em quem entrar no círculo.</p><p><b>Polegar direito</b>Mira e atira só para onde você apontar.</p><p><b>Caixas</b>Encoste ou atire para quebrar. Elas têm munição, kits de vida e moedas.</p><p><b>Armas</b>Nas Fases você só usa as armas que comprou na Loja. No Infinito elas também saem das caixas, mas são raras.</p><p><b>Moedas</b>Zumbis derrubam moedas. Passe perto para pegar e gaste na loja. Você fica com elas mesmo se perder.</p><p><b>Estrelas</b>Termine a fase com mais de 70% da vida para ganhar três.</p><p><b>No computador</b>WASD para andar, segure o mouse para mirar, números para trocar de arma.</p></main></section>
 <section class="ov dim" id="pause" hidden><h2>Pausado</h2><div class="box col"><button class="go" id="res">Continuar</button><div class="two"><button class="go alt" id="rst">Recomeçar</button><button class="go alt back">Menu</button></div><div style="display:flex;justify-content:center"><button class="ic snd" style="background:#4a4a56" aria-label="Som"><svg viewBox="0 0 22 22"><path d="M2 8h4l5-5v16l-5-5H2z"/><path class="on" d="M13 7h2v8h-2zM17 4h2v14h-2z"/></svg></button></div></div></section>
 <section class="ov dim" id="over" hidden><h2 id="ot"></h2><div class="box"><div class="stars" id="os"></div><div class="st"><div><b id="ow"></b><span id="owl" style="white-space:pre-line"></span></div><div><b id="ok"></b>zumbis</div><div><b id="oc"></b>moedas</div></div><div class="col"><div class="col duo"><button class="go" id="nxt">Próxima fase</button><button class="go" id="again">Jogar de novo</button></div><div class="two"><button class="go gold" id="oL">Loja</button><button class="go alt back">Menu</button></div></div></div></section>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="coin" viewBox="0 0 12 12"><path fill="#7a5208" d="M3 0h6v1h2v2h1v6h-1v2H9v1H3v-1H1V9H0V3h1V1h2z"/><path fill="#f4bd35" d="M3 1h6v2h2v6H9v2H3V9H1V3h2z"/><path fill="#fff0b0" d="M3 2h4v1H4v5H3z"/><path fill="#b97f12" d="M6 4h2v4H6z"/></symbol><symbol id="star" viewBox="0 0 12 12"><path d="M5 0h2v3h5v2h-1v1h-1v2h1v4H9v-1H7v-1H5v1H3v1H1V8h1V6H1V5H0V3h5z"/></symbol><symbol id="lock" viewBox="0 0 12 12"><path d="M3 1h6v4h2v7H1V5h2zM5 3v2h2V3z"/></symbol></svg>
@@ -100,7 +100,7 @@ const Z={
  comum:{hp:30,spd:52,dmg:7,s:1,from:1,wt:10,$:1},
  rapido:{hp:20,spd:96,dmg:5,s:.84,from:3,wt:4,$:2,tint:'rgba(240,190,40,.34)'},
  bruto:{hp:130,spd:37,dmg:14,s:1.38,from:5,wt:2,$:5,tint:'rgba(120,40,160,.32)'},
- chefe:{hp:600,spd:43,dmg:20,s:2.1,from:99,wt:0,$:40,tint:'rgba(200,20,30,.36)'}};
+ chefe:{hp:600,spd:43,dmg:20,s:1.8,r:34,from:99,wt:0,$:40,boss:1,an:1.7,fps:11,hitf:3,wait:.5,kb:.25}}; // boss: sprite próprio, golpe lento e pesado (hitf = frame do impacto)
 const ATK={reach:36,hit:54,fps:15,frame:2,wait:.22}; // golpe dos zumbis
 
 /* ---------- loja: preços e efeitos ---------- */
@@ -140,9 +140,12 @@ const img=new Image();let sheets=null;
 img.onload=()=>{const tint=col=>{const c=mk(img.width,img.height),x=c.getContext('2d');x.drawImage(img,0,0);if(col){x.globalCompositeOperation='source-atop';x.fillStyle=col;x.fillRect(0,0,c.width,c.height)}return c};
  sheets={base:tint(),hit:tint('rgba(255,255,255,.75)')};for(const k in Z)sheets[k]=Z[k].tint?tint(Z[k].tint):sheets.base};
 img.src='sprites.webp';
+const tintOf=(im,col)=>{const c=mk(im.width,im.height),x=c.getContext('2d');x.drawImage(im,0,0);if(col){x.globalCompositeOperation='source-atop';x.fillStyle=col;x.fillRect(0,0,c.width,c.height)}return c};
+let BS=null;const bimg=new Image();bimg.onload=()=>{BS={base:tintOf(bimg),hit:tintOf(bimg,'rgba(255,255,255,.75)')}};bimg.src='boss.webp'; // linha 0 andar, linha 1 atacar
 // [coluna, espelhado]: passo esquerdo, depois passo direito
 const WALK=[[0],[1],[4],[2],[1,1],[4,1]],SICK=[[1],[5],[0],[3],[2],[4]];
-function spr(sh,row,f,x,y,a,s){g.save();g.translate(x,y);g.rotate(a-Math.PI/2);g.scale((f[1]?-1:1)*s*K,s*K);g.drawImage(sh,f[0]*CW,row*CH,CW,CH,-PX,-PY,CW,CH);g.restore()}
+const SP={cw:CW,ch:CH,px:PX,py:PY},SB={cw:168,ch:170,px:84,py:66};
+function spr(sh,row,f,x,y,a,s,m=SP){g.save();g.translate(x,y);g.rotate(a-Math.PI/2);g.scale((f[1]?-1:1)*s*K,s*K);g.drawImage(sh,f[0]*m.cw,row*m.ch,m.cw,m.ch,-m.px,-m.py,m.cw,m.ch);g.restore()}
 
 /* ---------- chão claro, sem obstáculos ---------- */
 const gr=mk(M/2,M/2),gx=gr.getContext('2d');
@@ -188,25 +191,30 @@ function earn(n){G.got+=n;S.earned+=n}
 function say(b,s,t=1.8){const m=$('msg');m.children[0].textContent=b;m.children[1].textContent=s;m.children[1].hidden=!s;m.classList.add('on');clearTimeout(say.t);say.t=setTimeout(()=>m.classList.remove('on'),t*1000)}
 function crate(){const p=G.p;for(let i=0;i<20;i++){const a=R()*TAU,d=rnd(170,430),x=p.x+Math.cos(a)*d,y=p.y+Math.sin(a)*d;if(x>70&&y>70&&x<M-70&&y<M-70&&!G.cr.some(c=>hyp(c.x-x,c.y-y)<80)){G.cr.push({x,y,hp:45,hit:0});return}}}
 function nextWave(){G.wave++;fade();const w=G.wave,f=G.f;G.lv=f?f.lv+w-1:w;G.left=f?Math.round(6+G.lv*2.4):Math.round(5+w*3.6);G.spawn=.3;G.boss=f?f.boss&&w===f.waves:w%5===0;while(G.cr.length<3)crate();
- say(f?`Wave ${w} de ${f.waves}`:'Wave '+w,G.boss?'Um chefe está chegando':w===1?(f?'Fase '+(play.i+1)+': '+T.n:'Quebre as caixas para achar armas'):!f&&w===3?'Zumbis rápidos à vista':'');snd('w',220,440,.35,.07)}
+ say(f?`Wave ${w} de ${f.waves}`:'Wave '+w,G.boss?'Um chefe está chegando':w===1?(f?(Object.keys(S.guns).length?'Fase '+(play.i+1)+': '+T.n:'Só a pistola: compre armas na Loja'):'Armas são raras: aproveite as caixas'):!f&&w===3?'Zumbis rápidos à vista':'');snd('w',220,440,.35,.07)}
 function spawnZ(t){const r=hyp(view.w,view.h)/2/view.s+40,p=G.p;let x,y,n=0;do{const a=R()*TAU;x=p.x+Math.cos(a)*r;y=p.y+Math.sin(a)*r}while((x<-30||y<-30||x>M+30||y>M+30)&&++n<40);
- const d=Z[t],hp=d.hp*(1+(G.lv-1)*.13);G.z.push({t,x,y,hp,max:hp,s:d.s,r:15*d.s,spd:d.spd*rnd(.88,1.12)+Math.min(G.lv,25)*1.9,a:0,ph:R()*6,at:-1,cd:0,hit:0,kx:0,ky:0,did:false})}
+ const d=Z[t],hp=d.hp*(1+(G.lv-1)*.13);G.z.push({t,x,y,hp,max:hp,s:d.s,r:d.r||15*d.s,spd:d.spd*rnd(.88,1.12)+Math.min(G.lv,25)*1.9,a:0,ph:R()*6,at:-1,cd:0,hit:0,kx:0,ky:0,did:false})}
 function roll(){const l=Object.keys(Z).filter(k=>G.lv>=Z[k].from&&Z[k].wt);let s=l.reduce((a,k)=>a+Z[k].wt,0)*R();for(const k of l)if((s-=Z[k].wt)<0)return k;return'comum'}
 function bits(x,y,c,n,v=120){for(let i=0;i<n;i++){const a=R()*TAU,s=rnd(.2,1)*v;G.fx.push({k:'bit',x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,c:Array.isArray(c)?pick(c):c,z:pick([3,4,5]),t:0,d:rnd(.25,.55)})}if(G.fx.length>260)G.fx.splice(0,G.fx.length-260)}
 const txt=(x,y,s,c='#24242b')=>G.fx.push({k:'txt',x,y,s,c,t:0,d:1.3});
 
+/* ---------- caixas ---------- */
+const RARE={smg:5,escopeta:4,fuzil:2,sniper:1,granada:1}; // peso de cada arma no sorteio do Infinito
+const WEAPON_CHANCE=.22; // Infinito: chance de uma caixa ter arma (nas Fases é sempre 0)
+function loot(){const w=Object.keys(W).filter(k=>k!=='pistola'),un=w.filter(k=>!(k in G.guns)),armed=w.some(k=>k in G.guns),low=G.p.hp<G.st.hp*.5;
+ if(G.opened>1&&R()<(low?.34:.14))return{k:'med'};
+ if(armed&&R()<(G.f?.62:.5))return{k:'mun'};
+ if(!G.f&&un.length&&R()<WEAPON_CHANCE){let q=un.reduce((a,k)=>a+RARE[k],0)*R();for(const k of un)if((q-=RARE[k])<0)return{k};return{k:un[0]}}
+ return{k:'bag',v:Math.round(6+G.lv*1.5)}}
 function breakCrate(c){G.cr.splice(G.cr.indexOf(c),1);bits(c.x,c.y,['#a8692f','#7d4a1f','#d19a55'],18,150);snd('cr',1400,200,.22,.22,1);G.opened++;
- const r=R(),w=Object.keys(W).filter(k=>k!=='pistola'),un=w.filter(k=>!(k in G.guns));
- const low=G.p.hp<G.st.hp*.5,armed=w.some(k=>k in G.guns);
- if(G.opened>1&&r<(low?.34:.14))G.it.push({x:c.x,y:c.y,k:'med',t:0});
- else if(armed&&R()<.45)G.it.push({x:c.x,y:c.y,k:'mun',t:0});
- else{const pool=G.opened<3?['smg','escopeta','fuzil'].filter(k=>un.includes(k)):R()<.6&&un.length?un:w;G.it.push({x:c.x,y:c.y,k:pick(pool.length?pool:w),t:0})}}
-function take(i){if(i.k==='med'){G.p.hp=Math.min(G.st.hp,G.p.hp+40);txt(i.x,i.y-20,'+40 de vida','#2f7d24');snd('m',520,1040,.25,.08);return}
+ G.it.push({x:c.x,y:c.y,t:0,...loot()})}
+function take(i){if(i.k==='bag'){earn(i.v);txt(i.x,i.y-20,'+'+i.v+' moedas','#7a5208');snd('c',900,1400,.12,.07);return}
+ if(i.k==='med'){G.p.hp=Math.min(G.st.hp,G.p.hp+40);txt(i.x,i.y-20,'+40 de vida','#2f7d24');snd('m',520,1040,.25,.08);return}
  if(i.k==='mun'){for(const k in G.guns)if(k!=='pistola')G.guns[k]=Math.min(G.guns[k]+Math.ceil(cap(k)*.6),cap(k)*2);if(G.cur==='pistola')G.cur=bestGun();txt(i.x,i.y-20,'+ munição','#7a5208');snd('g',330,660,.2,.08);guns();return}
  const had=i.k in G.guns;G.guns[i.k]=Math.min((G.guns[i.k]||0)+cap(i.k),cap(i.k)*2);if(!had||G.cur==='pistola')G.cur=i.k;txt(i.x,i.y-20,(had?'+ munição: ':'')+W[i.k].n,'#1c4f9e');snd('g',330,880,.2,.08);guns()}
 function drop(z){let v=Z[z.t].$;const n=v>10?8:1;if(G.co.length>70){G.co[0].v+=v;return}for(let i=0;i<n;i++)G.co.push({x:z.x+rnd(-1,1)*(n>1?40:6),y:z.y+rnd(-1,1)*(n>1?40:6),v:v/n,t:R()*-.2})}
-function hurtZ(z,d,a,k=70){if(z.hp<=0)return;z.hp-=d;z.hit=.09;k/=z.s*z.s;z.kx+=Math.cos(a)*k;z.ky+=Math.sin(a)*k;bits(z.x,z.y,['#6f9a3a','#9bc45a'],3);
- if(z.hp<=0){G.kills++;drop(z);bits(z.x,z.y,['#6f9a3a','#9bc45a','#1f7f86','#46308a'],Math.round(13*z.s),170);splat(z.x,z.y,'#7fa544',z.s*1.2);snd('d',500,80,.2,.16,1);if(z.t==='chefe'){shake=10;for(let i=0;i<2;i++)G.it.push({x:z.x+i*50-25,y:z.y,k:i?'med':pick(['fuzil','sniper','granada']),t:0})}}}
+function hurtZ(z,d,a,k=70){if(z.hp<=0)return;z.hp-=d;z.hit=.09;k*=(Z[z.t].kb||1)/(z.s*z.s);z.kx+=Math.cos(a)*k;z.ky+=Math.sin(a)*k;bits(z.x,z.y,['#6f9a3a','#9bc45a'],3);
+ if(z.hp<=0){G.kills++;drop(z);bits(z.x,z.y,['#6f9a3a','#9bc45a','#1f7f86','#46308a'],Math.round(13*z.s),170);splat(z.x,z.y,'#7fa544',z.s*1.2);snd('d',500,80,.2,.16,1);if(z.t==='chefe'){shake=10;G.it.push({x:z.x+25,y:z.y,k:'med',t:0});if(G.f)G.it.push({x:z.x-25,y:z.y,k:'bag',v:40+G.lv*3,t:0});else{const un=['fuzil','sniper','granada'].filter(k=>!(k in G.guns));G.it.push({x:z.x-25,y:z.y,k:un.length?pick(un):'mun',t:0})}}}}
 function boom(x,y,r,d){G.fx.push({k:'boom',x,y,r,t:0,d:.35});shake=Math.max(shake,6);splat(x,y,'#8d7f60',3);snd('b',900,60,.45,.4,1);for(const z of G.z){const q=hyp(z.x-x,z.y-y);if(q<r+z.r)hurtZ(z,d*(1-.5*q/(r+z.r)),Math.atan2(z.y-y,z.x-x),200)}for(const c of[...G.cr])if(hyp(c.x-x,c.y-y)<r)breakCrate(c)}
 function fire(a,dist){const w=W[G.cur],p=G.p;G.cd=w.cd;G.flash=.05;
  const c=Math.cos(p.a),s=Math.sin(p.a),f=dist<60?8:15+w.len,o=dist<60?0:6; // cano na mão direita
@@ -238,9 +246,9 @@ function step(dt){const p=G.p;clock+=dt;
  G.co=G.co.filter(c=>{c.t+=dt;const dx=p.x-c.x,dy=p.y-c.y,d=hyp(dx,dy)||1;if(d<24){earn(c.v);snd('c',900,1400,.09,.05);return false}if(c.pull||(c.t>.2&&d<85)){c.pull=1;const v=Math.min(d,(260+c.t*60)*dt);c.x+=dx/d*v;c.y+=dy/d*v}return c.t<30});
  // zumbis
  for(let i=0;i<G.z.length;i++){const z=G.z[i],dx=p.x-z.x,dy=p.y-z.y,d=hyp(dx,dy)||1,reach=z.r+ATK.reach,touch_=z.r+17;z.a=Math.atan2(dy,dx);z.hit-=dt;z.cd-=dt;
-  if(z.at>=0){z.at+=dt*ATK.fps;if(!z.did&&z.at>=ATK.frame){z.did=true;if(d<z.r+ATK.hit)bite(Z[z.t].dmg)}if(z.at>=6){z.at=-1;z.cd=ATK.wait}}
+  if(z.at>=0){const zd=Z[z.t];z.at+=dt*(zd.fps||ATK.fps);if(!z.did&&z.at>=(zd.hitf||ATK.frame)){z.did=true;if(d<z.r+ATK.hit)bite(zd.dmg)}if(z.at>=6){z.at=-1;z.cd=zd.wait||ATK.wait}}
   else if(d<reach&&z.cd<=0){z.at=0;z.did=false}
-  if(d>touch_){const v=z.spd*(z.at>=0?.6:1)*dt;z.x+=dx/d*v;z.y+=dy/d*v;z.ph+=dt*z.spd*.12/z.s}
+  if(d>touch_){const v=z.spd*(z.at>=0?.6:1)*dt;z.x+=dx/d*v;z.y+=dy/d*v;z.ph+=dt*z.spd*.12/z.s*(Z[z.t].an||1)}
   z.x+=z.kx*dt*4;z.y+=z.ky*dt*4;const f=Math.exp(-dt*12);z.kx*=f;z.ky*=f;
   for(let j=i+1;j<G.z.length;j++){const q=G.z[j],ax=q.x-z.x,ay=q.y-z.y,mn=(z.r+q.r)*1.02;if(Math.abs(ax)<mn&&Math.abs(ay)<mn){const l=hyp(ax,ay)||1;if(l<mn){const u=(mn-l)/l*.25;z.x-=ax*u;z.y-=ay*u;q.x+=ax*u;q.y+=ay*u}}}}
  // balas
@@ -266,12 +274,12 @@ function draw(){const{w,h,s,d}=view;g.setTransform(d,0,0,d,0,0);g.fillStyle=T.e;
  g.strokeStyle=T.b;g.lineWidth=8;g.strokeRect(0,0,M,M);
  if(mode!=='home'&&!G.dead){const r=rng();g.beginPath();g.arc(p.x,p.y,r,0,TAU);g.fillStyle=G.man?'rgba(36,103,201,.03)':'rgba(36,103,201,.08)';g.fill();g.lineWidth=2.5;g.strokeStyle=G.man?'rgba(36,103,201,.18)':G.tgt?'rgba(216,50,60,.65)':'rgba(36,103,201,.5)';g.setLineDash([9,7]);g.lineDashOffset=-clock*12;g.stroke();g.setLineDash([]);
   if(G.man){g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle='rgba(216,50,60,.75)';for(let i=56;i<r;i+=15)g.fillRect(i,-1.5,8,3);g.fillRect(r-2,-7,4,14);g.restore()}}
- for(const i of G.it){const b=Math.sin(i.t*5)*3;if(i.t>20&&(i.t*6|0)%2)continue;g.fillStyle='rgba(90,66,20,.2)';g.fillRect(i.x-14,i.y+14,28,6);g.fillStyle='#fff';g.fillRect(i.x-23,i.y-16+b,46,32);g.fillStyle=i.k==='med'?'#fff':i.k==='mun'?'#f7d77e':'#2467c9';g.fillRect(i.x-20,i.y-13+b,40,26);
-  if(i.k==='mun')g.drawImage(munI,i.x-14,i.y-10+b,28,28);else if(i.k==='med'){g.fillStyle='#d8323c';g.fillRect(i.x-4,i.y-11+b,8,22);g.fillRect(i.x-11,i.y-4+b,22,8)}else g.drawImage(icons[i.k],i.x-18,i.y-11+b,36,22.5)}
+ for(const i of G.it){const b=Math.sin(i.t*5)*3;if(i.t>20&&(i.t*6|0)%2)continue;g.fillStyle='rgba(90,66,20,.2)';g.fillRect(i.x-14,i.y+14,28,6);g.fillStyle='#fff';g.fillRect(i.x-23,i.y-16+b,46,32);g.fillStyle=i.k==='med'?'#fff':i.k==='mun'||i.k==='bag'?'#f7d77e':'#2467c9';g.fillRect(i.x-20,i.y-13+b,40,26);
+  if(i.k==='mun')g.drawImage(munI,i.x-14,i.y-10+b,28,28);else if(i.k==='bag'){g.fillStyle='#7a5208';g.fillRect(i.x-10,i.y-10+b,20,20);g.fillStyle='#f4bd35';g.fillRect(i.x-8,i.y-8+b,16,16);g.fillStyle='#fff0b0';g.fillRect(i.x-5,i.y-5+b,3,10);g.fillStyle='#b97f12';g.fillRect(i.x+2,i.y-4+b,3,8)}else if(i.k==='med'){g.fillStyle='#d8323c';g.fillRect(i.x-4,i.y-11+b,8,22);g.fillRect(i.x-11,i.y-4+b,22,8)}else g.drawImage(icons[i.k],i.x-18,i.y-11+b,36,22.5)}
  for(const c of G.cr)if(vis(c))box(c.x,c.y,1,c.hit>0);
  for(const c of G.co)if(vis(c)&&!(c.t>25&&(c.t*6|0)%2)){const q=Math.abs(Math.sin(c.t*4+c.x))*.6+.4,z=c.v>4?1.3:1;g.save();g.translate(c.x,c.y);g.scale(q*z,z);g.fillStyle='#7a5208';g.fillRect(-7,-5,14,10);g.fillRect(-5,-7,10,14);g.fillStyle='#f4bd35';g.fillRect(-5,-4,10,8);g.fillRect(-4,-5,8,10);g.fillStyle='#fff0b0';g.fillRect(-3,-4,2,7);g.restore()}
- for(const z of G.z)if(vis(z)){shadow(z.x,z.y,z.r*1.25);const at=z.at>=0;spr(z.hit>0?sheets.hit:sheets[z.t],at?2:1,at?[Math.min(5,z.at|0)]:WALK[(z.ph|0)%6],z.x+(at?Math.cos(z.a)*Math.sin(Math.min(1,z.at/5)*Math.PI)*11:0),z.y+(at?Math.sin(z.a)*Math.sin(Math.min(1,z.at/5)*Math.PI)*11:0),z.a,z.s);
-  if(z.t!=='comum'&&z.hp<z.max&&z.t!=='rapido'){const l=z.r*2.2;g.fillStyle='#24242b';g.fillRect(z.x-l/2-1,z.y-z.r*2-8,l+2,6);g.fillStyle='#d8323c';g.fillRect(z.x-l/2,z.y-z.r*2-7,l*z.hp/z.max,4)}}
+ for(const z of G.z)if(vis(z)){shadow(z.x,z.y,z.r*1.25);const at=z.at>=0;{const bs=Z[z.t].boss;if(bs&&!BS)continue;const ln=at?Math.sin(Math.min(1,z.at/5)*Math.PI)*(bs?16:11):0;spr(bs?(z.hit>0?BS.hit:BS.base):z.hit>0?sheets.hit:sheets[z.t],bs?(at?1:0):at?2:1,at?[Math.min(5,z.at|0)]:bs?[(z.ph|0)%6]:WALK[(z.ph|0)%6],z.x+Math.cos(z.a)*ln,z.y+Math.sin(z.a)*ln,z.a,z.s,bs?SB:SP)}
+  if(z.t!=='comum'&&z.hp<z.max&&z.t!=='rapido'){const bs=Z[z.t].boss,l=bs?96:z.r*2.2,by=z.y-(bs?66:z.r*2+8);g.fillStyle='#24242b';g.fillRect(z.x-l/2-1,by,l+2,bs?8:6);g.fillStyle='#d8323c';g.fillRect(z.x-l/2,by+1,l*z.hp/z.max,bs?6:4)}}
  // player
  if(!G.dead||G.dead<1.4){shadow(p.x,p.y,19);const low=p.hp<G.st.hp*.35,st=p.mv>.05?p.t|0:0;let row=0,f=WALK[st%6];if(G.dead){row=3;f=[Math.min(5,G.dead*5|0)]}else if(p.hurt<.5){row=3;f=[Math.min(5,p.hurt*12|0)]}else if(low){row=3;f=SICK[st%6]}
   spr(p.hurt<.07?sheets.hit:sheets.base,row,f,p.x,p.y,p.a,1);
@@ -335,9 +343,9 @@ addEventListener('keyup',e=>{keys[e.key.toLowerCase()]=0});
 function size(){const w=$('app').clientWidth,h=$('app').clientHeight,d=Math.min(devicePixelRatio||1,2);view={w,h,d,s:Math.min(w,h)/410};cv.width=w*d;cv.height=h*d}
 const ro=new ResizeObserver(size);ro.observe($('app'));size();
 // cena da abertura: o player cercado pela horda
-function scene(){play={m:'inf',i:0};reset();const n=13;for(let i=0;i<n;i++){const a=i/n*TAU+.2,r=125+i%3*48;G.z.push({t:i%6==4?'bruto':i%5==2?'rapido':'comum',x:M/2+Math.cos(a)*r,y:M/2+Math.sin(a)*r,r:15,s:i%6==4?1.38:i%5==2?.84:1,a:a+Math.PI,ph:i,at:-1,hit:0,hp:1,max:1})}G.cr.push({x:M/2+85,y:M/2-75,hp:9,hit:0})}
+function scene(){play={m:'inf',i:0};reset();const n=13;for(let i=0;i<n;i++){const a=i/n*TAU+.2,r=125+i%3*48;G.z.push({t:i===10?'chefe':i%6==4?'bruto':i%5==2?'rapido':'comum',x:M/2+Math.cos(a)*r,y:M/2+Math.sin(a)*r,r:15,s:i===10?1.8:i%6==4?1.38:i%5==2?.84:1,a:a+Math.PI,ph:i,at:-1,hit:0,hp:1,max:1})}G.cr.push({x:M/2+85,y:M/2-75,hp:9,hit:0})}
 scene();menu();cloud();
 let last=0;function loop(t){const dt=Math.min(.033,(t-last)/1000||0);last=t;if(mode==='play'){step(dt);hud()}else if(mode==='home'){clock+=dt;cam.x=M/2+(view.w>view.h?view.w/view.s*.24:0);G.p.a=Math.PI/2+Math.sin(clock*.7)*1.1;for(const z of G.z)z.ph+=dt*6}draw();requestAnimationFrame(loop)}
 requestAnimationFrame(loop);
-window.ZI={S,save,menu,start,coins,get G(){return G},get mode(){return mode},step,hud,spawnZ,L,A};
+window.ZI={S,save,menu,start,coins,get G(){return G},get mode(){return mode},step,hud,spawnZ,crate,breakCrate,L,A};
 }</script></body></html>
